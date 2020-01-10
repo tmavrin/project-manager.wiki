@@ -24,4 +24,6 @@
 ### Delete Column
 * Delete option opens up when clicking on the wheel button on the top left.
 
+![](https://i.imgur.com/folXSf6.png)
+
 
